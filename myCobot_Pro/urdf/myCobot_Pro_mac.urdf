@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="myCobot_Pro">
+  <link
+    name="base">
+    <inertial>
+      <origin
+        xyz="-0.00686520814341728 0.000220586185287968 0.0796618826573651"
+        rpy="0 0 0" />
+      <mass
+        value="0.673123005835341" />
+      <inertia
+        ixx="0.00161223402098078"
+        ixy="-8.9696223047042E-06"
+        ixz="6.84296471505075E-05"
+        iyy="0.00151944839574036"
+        iyz="-3.73538252850835E-07"
+        izz="0.000947787978880843" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/base.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/base.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="-2.12767858316366E-06 0.0310874003576772 0.0327280881848746"
+        rpy="0 0 0" />
+      <mass
+        value="0.233002177639618" />
+      <inertia
+        ixx="0.000352115259222887"
+        ixy="7.26398072598623E-09"
+        ixz="6.7101432946563E-09"
+        iyy="0.000228665558606994"
+        iyz="-5.36372580826702E-05"
+        izz="0.000334743675191657" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.1691"
+      rpy="0 0 0" />
+    <parent
+      link="base" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="10"
+      velocity="5" />
+  </joint>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="0.124538344908053 1.08848044058359E-07 0.0377838317488782"
+        rpy="0 0 0" />
+      <mass
+        value="0.467590440255502" />
+      <inertia
+        ixx="0.000295133701654595"
+        ixy="2.11071448683202E-07"
+        ixz="-6.21756642592441E-08"
+        iyy="0.00332131675938405"
+        iyz="-9.26192965424049E-09"
+        izz="0.00339798445994655" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2"
+    type="revolute">
+    <origin
+      xyz="0 0.0893 0.0402"
+      rpy="1.5708 -3.1416 3.1416" />
+    <parent
+      link="link1" />
+    <child
+      link="link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-4.71"
+      upper="1.57"
+      effort="10"
+      velocity="5" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="0.127433241308203 -0.000196632607054723 -0.0660962889117419"
+        rpy="0 0 0" />
+      <mass
+        value="0.610997004606026" />
+      <inertia
+        ixx="0.00034391946776951"
+        ixy="1.32490637719066E-05"
+        ixz="0.000162869580526399"
+        iyy="0.00397768803445524"
+        iyz="-2.68960234213332E-07"
+        izz="0.00404514509841327" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3"
+    type="revolute">
+    <origin
+      xyz="0.25 0 -0.0077997"
+      rpy="0 0 0" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.62"
+      upper="2.62"
+      effort="10"
+      velocity="5" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="0.0190866269451917 0.00045115355484376 0.0492832655487797"
+        rpy="0 0 0" />
+      <mass
+        value="0.143946980002621" />
+      <inertia
+        ixx="9.61923634552122E-05"
+        ixy="-6.23901181466456E-07"
+        ixz="-5.42656543632883E-06"
+        iyy="7.66118811015413E-05"
+        iyz="-1.05177948304556E-07"
+        izz="6.59343711422729E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint4"
+    type="revolute">
+    <origin
+      xyz="0.25 0 -0.0253"
+      rpy="0 0 1.5708" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-4.54"
+      upper="1.4"
+      effort="10"
+      velocity="5" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="-0.000102970569151593 0.0203508044938121 0.0428239476257638"
+        rpy="0 0 0" />
+      <mass
+        value="0.210665009350921" />
+      <inertia
+        ixx="0.000118623978618349"
+        ixy="3.51921748087846E-07"
+        ixz="1.30798130990566E-07"
+        iyy="0.000141476119024114"
+        iyz="-1.7138239913204E-05"
+        izz="0.000112316343488157" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="0.0615 0 0.0533"
+      rpy="1.5708 0 1.5708" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.9"
+      upper="2.9"
+      effort="10"
+      velocity="5" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="-3.84151173268878E-16 0 -0.00390000000000007"
+        rpy="0 0 0" />
+      <mass
+        value="0.00154377862997405" />
+      <inertia
+        ixx="7.73927102778589E-07"
+        ixy="-4.1090917831039E-30"
+        ixz="2.90250580317268E-21"
+        iyy="7.73927102778585E-07"
+        iyz="-3.58099936937095E-24"
+        izz="1.53220029024924E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package:///Users/jeevan/Library/CloudStorage/OneDrive-ArizonaStateUniversity/Documents/Assignments/RAS_545_Lab/Lab Code/Lab 5/myCobot_Pro/meshes/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint6"
+    type="revolute">
+    <origin
+      xyz="0 0.060997 0.0455"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.04"
+      upper="3.04"
+      effort="10"
+      velocity="5" />
+  </joint>
+</robot>
