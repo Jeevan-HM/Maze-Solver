@@ -3,7 +3,7 @@
 **Author:** Jeevan Hebbal Manjunath  
 **Institution:** Arizona State University  
 **Date:** Dec 12, 2024  
-
+**YouTube:** https://youtu.be/yEy-tx1I1OM
 ## 📌 Overview
 This project demonstrates an **autonomous maze-solving system** using the **MyCobot Pro 600** robotic arm.  
 It integrates **image processing**, **robotic kinematics**, **trajectory planning**, and **digital twin simulation** to solve a physical **4x4 maze**.
